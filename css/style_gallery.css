@@ -45,6 +45,7 @@ body {
   z-index: 10; /* Ensures the zoomed image sits above other content */
 }
 
+
 /* Responsive layout - makes a two column-layout instead of four columns */
 @media screen and (max-width: 800px) {
   .column {
